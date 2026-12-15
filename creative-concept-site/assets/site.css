@@ -1,0 +1,50 @@
+/* Creative Concept: shared styles for every page */
+body{margin:0;background:#FFFFFF}
+*{box-sizing:border-box}
+a{color:inherit}
+img{max-width:100%}
+.paper{background-color:#FFFFFF}
+.tone{background-color:#222222}
+.ink{filter:url(#ink)}
+.nl{background:linear-gradient(#BF6B27,#BF6B27) 0 100%/0 2px no-repeat;transition:background-size .25s}.nl:hover{background-size:100% 2px}
+.cta{transition:background .15s}.cta:hover{background:#A85A1E!important}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #BF6B27;outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+input,select,textarea,button{font:inherit}
+
+/* ---------- tablets and phones ---------- */
+@media (max-width: 900px){
+  /* tighter side padding everywhere */
+  [style*="max-width: 1320px"]{padding-left:20px!important;padding-right:20px!important}
+  section > div[style*="padding: 120px"]{padding-top:72px!important;padding-bottom:72px!important}
+  /* header: wordmark + quote button only */
+  header nav{display:none!important}
+  header [style*="border-left"]{border-left:0!important;padding-left:0!important;margin-left:auto}
+  header [style*="border-left"] a[href^="tel"]{display:none!important}
+  header .wm{font-size:22px!important}
+  header img[style*="width: 48px"]{width:38px!important;height:38px!important}
+  /* every 12-column grid stacks */
+  [style*="repeat(12"]{grid-template-columns:minmax(0,1fr)!important;row-gap:28px!important}
+  [style*="grid-column"]{grid-column:1 / -1!important}
+  [style*="grid-row: span"]{grid-row:auto!important}
+  /* service rows stack */
+  [style*="grid-template-columns: 64px"]{grid-template-columns:minmax(0,1fr)!important;row-gap:12px!important}
+  /* four-step process stacks */
+  [style*="repeat(4, minmax"]{grid-template-columns:minmax(0,1fr)!important;row-gap:32px!important}
+  /* forms go single column */
+  form[style*="repeat(2"],form [style*="repeat(2"]{grid-template-columns:minmax(0,1fr)!important}
+  /* work gallery: two across */
+  #work [style*="repeat(12"]{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-rows:170px!important;row-gap:8px!important}
+  #work figure{grid-column:auto!important}
+  #work figure:first-child{grid-column:1 / -1!important}
+  /* big quote mark */
+  [style*="font-size: 160px"]{font-size:96px!important}
+  /* hero shirt sits under the headline */
+  #top .tee-col{margin-top:8px}
+  .ticker-label{padding:16px 20px!important}
+}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+@media (max-width: 900px){
+  #process [style*="repeat(4, minmax"]{border-top:0!important}
+  #process [style*="repeat(4, minmax"] > div{border-top:2px solid #1F1F1F}
+}
